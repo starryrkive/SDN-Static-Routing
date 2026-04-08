@@ -82,7 +82,7 @@ After restarting the controller and Mininet, the same flow rules were reinstalle
 
 ## 9. Proof of Execution
 
-Screenshots are provided in the `screenshots/` directory:
+Project screenshots are included in the repository.
 
 * ping.png
 * flows.png
